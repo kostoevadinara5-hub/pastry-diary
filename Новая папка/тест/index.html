@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест — Pastry Chef's Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <a href="../file.html" class="back-link">← На главную</a>
+
+        <nav class="top-nav">
+            <a href="../file.html">Все</a>
+            <a href="../рецепты/index.html">Рецепты</a>
+            <a href="../записи/index.html">Записи</a>
+            <a href="index.html" class="active">Тест</a>
+            <a href="../отзывы/index.html">Отзывы</a>
+        </nav>
+
+        <h1>Тест</h1>
+    </header>
+
+    <main class="section">
+        <h2>Какой десерт ты хочешь сегодня?</h2>
+
+        <div id="quiz" class="quiz">
+            <div class="quiz-progress">
+                Вопрос <span id="current-q">1</span> из 15
+            </div>
+
+            <h3 id="question-text" class="question-text"></h3>
+
+            <div id="answers" class="answers"></div>
+        </div>
+
+        <div id="result" class="result" style="display:none;">
+            <h3 id="result-title"></h3>
+            <div class="result-img">
+                <img id="result-img" src="" alt="">
+            </div>
+            <p id="result-text"></p>
+            <button id="restart" class="restart-btn">Пройти ещё раз</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

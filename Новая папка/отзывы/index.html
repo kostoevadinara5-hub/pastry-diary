@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы — Pastry Chef's Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <a href="../file.html" class="back-link">← На главную</a>
+
+        <nav class="top-nav">
+            <a href="../file.html">Все</a>
+            <a href="../рецепты/index.html">Рецепты</a>
+            <a href="../записи/index.html">Записи</a>
+            <a href="../тест/index.html">Тест</a>
+            <a href="index.html" class="active">Отзывы</a>
+        </nav>
+
+        <h1>Отзывы</h1>
+    </header>
+
+    <main class="section">
+        <h2>Что говорят читатели</h2>
+
+        <div class="reviews" id="reviews-list">
+            <article class="review">
+                <div class="review-header">
+                    <span class="review-name">Анна, 28 лет</span>
+                    <span class="review-date">12 мая</span>
+                </div>
+                <p class="review-text">Торт «Голубое утро» получился с первого раза! Очень понятные шаги и точные пропорции. Спасибо за дневник!</p>
+                <div class="review-stars">★★★★★</div>
+            </article>
+
+            <article class="review">
+                <div class="review-header">
+                    <span class="review-name">Игорь, 35 лет</span>
+                    <span class="review-date">18 мая</span>
+                </div>
+                <p class="review-text">Я не кондитер, но рецепт шоколадных трюфелей осилил. Домашние были в восторге. Особенно понравилось, что всё расписано по шагам.</p>
+                <div class="review-stars">★★★★☆</div>
+            </article>
+
+            <article class="review">
+                <div class="review-header">
+                    <span class="review-name">Мария, 22 года</span>
+                    <span class="review-date">25 мая</span>
+                </div>
+                <p class="review-text">Макаруны с лавандой — это любовь. Немного потренировалась с формой, но результат того стоил. Буду пробовать ещё!</p>
+                <div class="review-stars">★★★★★</div>
+            </article>
+
+            <article class="review">
+                <div class="review-header">
+                    <span class="review-name">Дмитрий, 41 год</span>
+                    <span class="review-date">2 июня</span>
+                </div>
+                <p class="review-text">Отличный сайт для вдохновения. Понравилось, что рецепты можно раскрыть и сразу посмотреть состав. Удобно готовить с телефона.</p>
+                <div class="review-stars">★★★★☆</div>
+            </article>
+        </div>
+
+        <section class="review-form-wrap">
+            <h2>Оставить отзыв</h2>
+            <form id="review-form" class="review-form">
+                <label>
+                    Ваше имя
+                    <input type="text" id="name" name="name" placeholder="Например: Ольга, 30 лет" required>
+                </label>
+
+                <label>
+                    Оценка
+                    <select id="rating" name="rating">
+                        <option value="5">★★★★★ — Отлично</option>
+                        <option value="4">★★★★☆ — Хорошо</option>
+                        <option value="3">★★★☆☆ — Нормально</option>
+                        <option value="2">★★☆☆☆ — Так себе</option>
+                        <option value="1">★☆☆☆☆ — Плохо</option>
+                    </select>
+                </label>
+
+                <label>
+                    Отзыв
+                    <textarea id="text" name="text" rows="4" placeholder="Поделитесь впечатлениями..." required></textarea>
+                </label>
+
+                <button type="submit">Опубликовать</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
