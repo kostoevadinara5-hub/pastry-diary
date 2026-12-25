@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Записи — Pastry Chef's Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <a href="../file.html" class="back-link">← На главную</a>
+
+        <nav class="top-nav">
+            <a href="../file.html">Все</a>
+            <a href="../рецепты/index.html">Рецепты</a>
+            <a href="index.html" class="active">Записи</a>
+            <a href="../тест/index.html">Тест</a>
+            <a href="../отзывы/index.html">Отзывы</a>
+        </nav>
+
+        <h1>Записи</h1>
+    </header>
+
+    <main class="section">
+        <h2>Мои рецепты</h2>
+
+        <section class="note-form-wrap">
+            <h3 id="form-title">Новая запись</h3>
+            <form id="note-form" class="note-form">
+                <input type="hidden" id="edit-index" value="-1">
+
+                <label>
+                    Название десерта
+                    <input type="text" id="title" placeholder="Например: Торт «Нежность»" required>
+                </label>
+
+                <label>
+                    Время приготовления
+                    <input type="text" id="time" placeholder="Например: 1 час 30 минут" required>
+                </label>
+
+                <div class="field-group">
+                    <span class="field-label">Ингредиенты и количество</span>
+                    <div id="ingredients-list" class="dynamic-list"></div>
+                    <button type="button" id="add-ingredient" class="add-line">+ Добавить ингредиент</button>
+                </div>
+
+                <div class="field-group">
+                    <span class="field-label">Действия</span>
+                    <div id="steps-list" class="dynamic-list"></div>
+                    <button type="button" id="add-step" class="add-line">+ Добавить шаг</button>
+                </div>
+
+                <label>
+                    Картинка (по желанию)
+                    <input type="file" id="image" accept="image/*">
+                </label>
+
+                <div class="form-actions">
+                    <button type="submit" id="save-btn">Сохранить</button>
+                    <button type="button" id="cancel-btn" class="cancel-btn" style="display:none;">Отменить</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="notes" id="notes-list">
+            <p class="placeholder" id="empty-note">Пока записей нет. Добавьте первую!</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
